@@ -70,6 +70,10 @@ section h2 {
   margin-bottom: 36px;
 }
 
+.hero-content h3 {
+  color: white;
+}
+
 section h3 {
   font-size: 1.5em;
   text-align: center;
@@ -593,10 +597,6 @@ nav ul li a.active {
     justify-content: center;
     color: white;
     text-align: center;
-  }
-
-  .hero-content h3 {
-    color: white;
   }
 
   .submenu {
