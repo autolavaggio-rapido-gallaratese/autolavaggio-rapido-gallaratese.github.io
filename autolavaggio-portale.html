@@ -3,156 +3,149 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Autolavaggio Rapido Gallaratese</title>
+    <title>Autolavaggio Portale | Autolavaggio Rapido Gallaratese</title>
+    <meta name="description" content="Autolavaggio a portale self-service H24 a Gallarate: cera, asciugatura e spazzole antigraffio." />
+    <meta name="theme-color" content="#023e8a" />
+    <link rel="icon" type="image/webp" href="images/logo.webp" />
+    <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="53f665ec-fee5-4432-b269-b1250a5b01ad" data-blockingmode="auto" type="text/javascript"></script>
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preload" href="fonts/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 <header id="site-header">
     <div class="logo">
-        <img src="images/logo.webp" alt="Logo del sito" id="site-logo">
+        <a href="index.html" aria-label="Autolavaggio Rapido Gallaratese - Home">
+            <img src="images/logo.webp" alt="Logo Autolavaggio Rapido Gallaratese" id="site-logo" width="990" height="760">
+        </a>
     </div>
 
-    <nav class="main-nav">
+    <nav class="main-nav" aria-label="Menu principale">
         <ul>
             <li><a href="index.html">Home</a></li>
             <li class="has-submenu">
-                <a href="#" class="submenu-toggle active">Servizi</a>
+                <button type="button" class="submenu-toggle active" aria-expanded="false" aria-haspopup="true">Servizi <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
                 <ul class="submenu">
-                    <li><a href="autolavaggio-tunnel.html">Autolavaggio Tunnel</a></li>
-                    <li><a href="autolavaggio-portale.html">Autolavaggio Portale</a></li>
-                    <li><a href="autolavaggio-piste.html">Autolavaggio Piste</a></li>
-                    <li><a href="lavanderia.html">Lavanderia</a></li>
+                    <li><a href="autolavaggio-tunnel.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>Autolavaggio Tunnel</a></li>
+                    <li><a href="autolavaggio-portale.html" class="active" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>Autolavaggio Portale</a></li>
+                    <li><a href="autolavaggio-piste.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg>Autolavaggio Piste</a></li>
+                    <li><a href="lavanderia.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h3"/><path d="M17 6h.01"/><rect width="18" height="20" x="3" y="2" rx="2"/><circle cx="12" cy="13" r="5"/><path d="M12 18a2.5 2.5 0 0 0 0-5 2.5 2.5 0 0 1 0-5"/></svg>Lavanderia</a></li>
                 </ul>
             </li>
             <li><a href="contatti.html">Contatti</a></li>
         </ul>
     </nav>
 
-    <div class="hamburger" id="hamburger">
+    <button type="button" class="hamburger" id="hamburger" aria-label="Apri il menu" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
-    </div>
+    </button>
 </header>
 
-<section class="hero">
-    <div class="overlay"></div>
+<section class="page-hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="overlay" aria-hidden="true"></div>
+    <div class="bubbles" aria-hidden="true"><span style="--x:4%;--s:18px;--d:14s;--delay:-0s"></span><span style="--x:12%;--s:34px;--d:18s;--delay:-3s"></span><span style="--x:21%;--s:12px;--d:11s;--delay:-6s"></span><span style="--x:30%;--s:26px;--d:16s;--delay:-1s"></span><span style="--x:41%;--s:16px;--d:13s;--delay:-8s"></span><span style="--x:52%;--s:40px;--d:20s;--delay:-4s"></span><span style="--x:61%;--s:14px;--d:12s;--delay:-2s"></span><span style="--x:70%;--s:28px;--d:17s;--delay:-7s"></span><span style="--x:79%;--s:20px;--d:14s;--delay:-5s"></span><span style="--x:88%;--s:36px;--d:19s;--delay:-9s"></span><span style="--x:95%;--s:14px;--d:12s;--delay:-3.5s"></span><span style="--x:47%;--s:10px;--d:10s;--delay:-11s"></span></div>
     <div class="hero-content">
-        <h3 class="fade-in">Autolavaggio Portale</h3>
+        <span class="hero-badge"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>Self-service · H24</span>
+        <h1>Autolavaggio Portale</h1>
+        
+        <ol class="breadcrumb"><li><a href="index.html">Home</a></li><li><a href="index.html#servizi">Servizi</a></li><li aria-current="page">Autolavaggio Portale</li></ol>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,64 C240,128 480,128 720,80 C960,32 1200,8 1440,48 L1440,120 L0,120 Z"/></svg>
+</section>
+
+<section class="section">
+    <div class="container service-intro">
+        <div>
+            <span class="eyebrow reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>Self-service · H24</span>
+            <h2 class="section-title reveal">Il modo più comodo per lavare la propria auto in autonomia</h2>
+            <div class="chips reveal"><span class="chip"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Lunedì – Domenica: H24</span></div>
+            <a href="contatti.html" class="btn btn-blue reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Come raggiungerci <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="service-media reveal reveal-right">
+            <img src="images/test-servizi.webp" alt="Autolavaggio Portale" loading="lazy" width="3724" height="2096">
+            <div class="service-media__badge">
+                <span class="badge-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+                <span><strong>Aperto H24</strong><span>Tutti i giorni</span></span>
+            </div>
+        </div>
     </div>
 </section>
 
-<section id="servizi-portale" class="centered" style="padding: 30px 20px;">
-    <h3 class="fade-in">Il modo più comodo per lavare la propria auto in autonomia</h3>
-    <span class="fade-in">Lunedì - Domenica: H24</span>
-    <br>
-    <br>
-    <div class="star-box fade-in">
-        <i class="fas fa-star"></i>
-        <span>Lavaggio del veicolo con cera ed asciugatura in un tempo record</span>
+<section class="section hours-section">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>Perché sceglierci</span>
+            <h2 class="section-title reveal">Cosa offriamo</h2>
+        </div>
+        <div class="feature-grid" data-stagger="90">
+            <div class="feature-card reveal">
+                <span class="feature-card__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <p>Lavaggio del veicolo con cera ed asciugatura in un tempo record</p>
+            </div>
+            <div class="feature-card reveal">
+                <span class="feature-card__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <p>Pulizia profonda dei cerchioni</p>
+            </div>
+            <div class="feature-card reveal">
+                <span class="feature-card__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <p>Acqua in alta pressione</p>
+            </div>
+            <div class="feature-card reveal">
+                <span class="feature-card__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <p>Spazzole di lavaggio in tessuto antigraffio</p>
+            </div>
+        </div>
     </div>
-    <br>
-    <div class="star-box fade-in">
-        <i class="fas fa-star"></i>
-        <span>Pulizia profonda dei cerchioni</span>
-    </div>
-    <br>
-    <div class="star-box fade-in">
-        <i class="fas fa-star"></i>
-        <span>Acqua in alta pressione</span>
-    </div>
-    <br>
-    <div class="star-box fade-in">
-        <i class="fas fa-star"></i>
-        <span>Spazzole di lavaggio in tessuto antigraffio</span>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="cta-band reveal reveal-zoom">
+            <h2>Ti aspettiamo in Viale Milano</h2>
+            <p>Tunnel servito, self-service H24 e lavanderia: tutto nello stesso posto, a Gallarate.</p>
+            <a href="contatti.html" class="btn btn-primary">Contatti e indicazioni <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="other-services reveal">
+            <a href="autolavaggio-tunnel.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>Autolavaggio Tunnel</a>
+            <a href="autolavaggio-piste.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg>Autolavaggio Piste</a>
+            <a href="lavanderia.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h3"/><path d="M17 6h.01"/><rect width="18" height="20" x="3" y="2" rx="2"/><circle cx="12" cy="13" r="5"/><path d="M12 18a2.5 2.5 0 0 0 0-5 2.5 2.5 0 0 1 0-5"/></svg>Lavanderia</a>
+        </div>
     </div>
 </section>
 
 <footer>
-    <p>&copy; 2025 Autolavaggio Rapido Gallaratese. Tutti i diritti riservati.</p>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="images/logo.webp" alt="Logo Autolavaggio Rapido Gallaratese" width="990" height="760" loading="lazy">
+                <p>Il tuo autolavaggio di fiducia dal 1989: tunnel servito, lavaggio self-service H24 e lavanderia self-service a Gallarate.</p>
+            </div>
+            <div>
+                <h4>Servizi</h4>
+                <ul>
+                    <li><a href="autolavaggio-tunnel.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>Autolavaggio Tunnel</a></li>
+                    <li><a href="autolavaggio-portale.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>Autolavaggio Portale</a></li>
+                    <li><a href="autolavaggio-piste.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>Autolavaggio Piste</a></li>
+                    <li><a href="lavanderia.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>Lavanderia</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contatti</h4>
+                <ul>
+                    <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Autolavaggio+Rapido+Gallaratese+Viale+Milano+35+Gallarate" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Viale Milano 35/37, Gallarate</a></li>
+                    <li><a href="tel:+390331698459"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+39 0331698459</a></li>
+                    <li><a href="mailto:rapido.lavaggio@gmail.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>rapido.lavaggio@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span data-year>2025</span> Autolavaggio Rapido Gallaratese. Tutti i diritti riservati.</p>
+        </div>
+    </div>
 </footer>
 </body>
 </html>
-
-<script>
-    const header = document.getElementById('site-header');
-    const hamburger = document.getElementById('hamburger');
-    const nav = document.querySelector('.main-nav');
-    const navLinks = document.querySelectorAll('.main-nav a');
-
-    // Cambia sfondo al scroll
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 50) {
-        header.classList.add('scrolled');
-      } else {
-        header.classList.remove('scrolled');
-      }
-    });
-
-    // Toggle menu mobile
-    hamburger.addEventListener('click', (e) => {
-      e.stopPropagation(); // Impedisce la propagazione del click
-      nav.classList.toggle('active');
-      hamburger.classList.toggle('open');
-    });
-
-    // Chiudi menu al click su un link
-    navLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        nav.classList.remove('active');
-        hamburger.classList.remove('open');
-      });
-    });
-
-    // Chiudi menu al click fuori dal menu e hamburger
-    document.addEventListener('click', (event) => {
-      const clickedOutside = !nav.contains(event.target) && !hamburger.contains(event.target);
-
-      if (clickedOutside) {
-        nav.classList.remove('active');
-        hamburger.classList.remove('open');
-      }
-    });
-
-    document.addEventListener("DOMContentLoaded", () => {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target); // Rimuove l'osservazione dopo l'animazione
-        }
-      });
-    }, {
-      threshold: 0.3 // Parte quando almeno il 30% è visibile
-    });
-
-    document.querySelectorAll('.fade-in').forEach(el => {
-      observer.observe(el);
-    });
-  });
-
-  document.addEventListener("DOMContentLoaded", function () {
-  const trigger = document.querySelector(".submenu-toggle");
-  if (!trigger) return;
-
-  const parent = trigger.closest(".has-submenu");
-
-  trigger.addEventListener("click", function (e) {
-    e.preventDefault();
-    parent.classList.toggle("open");
-  });
-
-  document.addEventListener("click", function (e) {
-    if (!parent.contains(e.target) && !trigger.contains(e.target)) {
-      parent.classList.remove("open");
-    }
-    });
-  });
-
-  document.querySelectorAll(".submenu a").forEach(link => {
-    link.addEventListener("click", () => {
-        parent.classList.remove("open");
-    });
-  });
-</script>
